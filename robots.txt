@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://keypeet.github.io/sitemap.xml
